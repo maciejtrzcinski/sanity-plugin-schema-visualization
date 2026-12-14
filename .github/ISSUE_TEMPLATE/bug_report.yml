@@ -37,7 +37,7 @@ body:
     attributes:
       label: Sanity version
       description: Output of `npx sanity versions` (the `sanity` line is enough).
-      placeholder: sanity 6.10.1
+      placeholder: sanity 7.0.0
     validations:
       required: true
 

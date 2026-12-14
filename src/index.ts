@@ -1,6 +1,8 @@
+import '@sanity/ui/styles.css'
 import {ProjectsIcon} from '@sanity/icons/Projects'
 import {lazy} from 'react'
-import {defineLocaleResourceBundle, definePlugin, type LocaleResourceBundle} from 'sanity'
+import {definePlugin} from 'sanity'
+import {defineLocaleResourceBundle, type LocaleResourceBundle} from 'sanity/i18n'
 
 import type {SchemaVisualizationOptions} from './config'
 import {I18N_NAMESPACE} from './i18nNamespace'

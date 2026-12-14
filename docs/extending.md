@@ -627,7 +627,8 @@ Every string the tool paints lives in a Studio locale bundle under the
 for the same namespace, exactly as for a first-party tool:
 
 ```ts
-import {defineConfig, defineLocaleResourceBundle} from 'sanity'
+import {defineConfig} from 'sanity'
+import {defineLocaleResourceBundle} from 'sanity/i18n'
 
 export default defineConfig({
   // ...

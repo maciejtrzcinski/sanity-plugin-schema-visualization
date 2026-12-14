@@ -33,7 +33,7 @@ export default defineConfig({
 })
 ```
 
-Works with Sanity 5 and 6, React 19.2+ and styled-components 6.1+.
+Works with Sanity 6.25+ and 7, React 19.2+ and styled-components 6.1+.
 
 It reads the compiled schema in the browser and nothing else. Document data is
 only touched if you turn on `documentCounts`, and then only when you click the

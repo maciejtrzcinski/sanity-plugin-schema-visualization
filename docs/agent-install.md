@@ -45,20 +45,16 @@ Everything below is written for the agent.
 Read the **installed** versions, not just the ranges in `package.json`
 (`node_modules/<name>/package.json`, or `npm ls <name>` / `pnpm why <name>`):
 
-| Package             | Needs            |
-| ------------------- | ---------------- |
-| `sanity`            | `5.x` or `6.x`   |
-| `react`             | `19.2` or newer  |
-| `react-dom`         | `19.2` or newer  |
-| `styled-components` | `6.1` or newer   |
-| Node.js             | 20.19+ or 22.12+ |
+| Package             | Needs             |
+| ------------------- | ----------------- |
+| `sanity`            | `6.25+` or `7.x`  |
+| `react`             | `19.2.2` or newer |
+| `react-dom`         | `19.2.2` or newer |
+| `styled-components` | `6.1.15` or newer |
+| Node.js             | 22.12+            |
 
 If anything is out of range, stop. Tell the user which package is too old and
-that upgrading it is their call. Sanity 4 and older are not supported.
-
-On Sanity 5 the Studio ends up with two copies of `@sanity/ui` (its own v3 and
-the plugin's v4). That's expected and works. Don't add overrides or
-resolutions to dedupe it.
+that upgrading it is their call. Sanity 5 and older are not supported.
 
 ## 3. Install
 
