@@ -56,7 +56,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        sanity: ['5', 'latest', 'next']
+        sanity: ['6.25', '6', 'latest', 'next']
     # `next` is Sanity's prerelease line: a failure there is an early warning,
     # not a broken build.
     continue-on-error: ${{ matrix.sanity == 'next' }}

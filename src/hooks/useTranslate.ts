@@ -1,5 +1,5 @@
 import {useCallback} from 'react'
-import {useTranslation} from 'sanity'
+import {useTranslation} from 'sanity/i18n'
 
 import {englishTemplate, interpolate, type TranslateFn} from '../i18n'
 import {I18N_NAMESPACE} from '../i18nNamespace'

@@ -23,8 +23,8 @@ const translation = {t: (_key: string, options: {defaultValue: string}) => optio
 vi.mock('sanity', () => ({
   useClient: (options: {apiVersion: string}) => useClient(options),
   usePerspective: () => perspective.current,
-  useTranslation: () => translation,
 }))
+vi.mock('sanity/i18n', () => ({useTranslation: () => translation}))
 const toast = {push: vi.fn()}
 vi.mock('@sanity/ui/toast', () => ({useToast: () => toast}))
 

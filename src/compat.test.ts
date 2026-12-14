@@ -107,7 +107,7 @@ describe('isFieldRequired, via schemaToGraph', () => {
   })
 })
 
-// Canaries: CI runs these against Sanity 5.x, `latest` and `next`.
+// Canaries: CI runs these against every `sanity` in its `sanity-compat` matrix.
 describe('against the installed Sanity', () => {
   const blankSchema = () => createSchema({name: 'blank', types: []})
 
