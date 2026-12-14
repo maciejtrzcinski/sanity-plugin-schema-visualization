@@ -5,6 +5,17 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.0-beta.8](https://github.com/maciejtrzcinski/sanity-plugin-schema-visualization/compare/v1.0.0-beta.7...v1.0.0-beta.8) (2026-12-14)
+
+### ⚠ BREAKING CHANGES
+
+- Sanity 5 and Node 20 are no longer supported. Studios
+  need sanity 6.25 or newer.
+
+### Features
+
+- support Sanity Studio 7, drop Sanity 5 ([#10](https://github.com/maciejtrzcinski/sanity-plugin-schema-visualization/issues/10)) ([b9e8572](https://github.com/maciejtrzcinski/sanity-plugin-schema-visualization/commit/b9e8572251dbe75fe673b7f572243c57aafe639f))
+
 ## [1.0.0-beta.7](https://github.com/maciejtrzcinski/sanity-plugin-schema-visualization/compare/v1.0.0-beta.6...v1.0.0-beta.7) (2026-11-26)
 
 ### Bug Fixes
